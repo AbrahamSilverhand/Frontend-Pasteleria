@@ -1,0 +1,74 @@
+main {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 2.5rem 8%;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+h2 {
+  text-align: center;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Tarjetas de formulario (login y registro) */
+.formulario {
+  flex: 1 1 320px;
+  background: #ffffff;
+  padding: 1.5rem 1.7rem;
+  border-radius: 18px;
+  border: 1px solid #f0d2c0;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
+}
+
+.formulario h3 {
+  margin-top: 0;
+  margin-bottom: 0.9rem;
+}
+
+.formulario form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.formulario label {
+  font-size: 0.85rem;
+}
+
+.formulario input {
+  padding: 0.45rem 0.65rem;
+  border-radius: 8px;
+  border: 1px solid #e0c5b1;
+  font-size: 0.9rem;
+}
+
+.formulario input:focus {
+  outline: 2px solid #f8b4c4;
+  border-color: #f8b4c4;
+}
+
+.formulario button {
+  margin-top: 0.6rem;
+  padding: 0.55rem 0.7rem;
+  border-radius: 999px;
+  border: none;
+  background: #e35b7a;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.formulario button:hover {
+  background: #c74463;
+}
+
+/* Mensajes de error/información si los hay */
+.formulario p {
+  font-size: 0.85rem;
+}

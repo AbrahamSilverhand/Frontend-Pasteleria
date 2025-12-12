@@ -1,0 +1,146 @@
+.carrito {
+  position: fixed;
+  right: 4%;
+  top: 120px;
+  width: 300px;
+  max-height: 70vh;
+  overflow-y: auto;
+  background: #ffffff;
+  border-radius: 18px;
+  border: 1px solid #f0d2c0;
+  padding: 1.2rem 1.1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  color: #4a2c2a;
+  z-index: 30;
+}
+
+.carrito-titulo {
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+.carrito-vacio {
+  font-size: 0.9rem;
+  text-align: center;
+  color: #7a6355;
+}
+
+/* Lista de productos en el carrito */
+.carrito-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  margin-bottom: 0.8rem;
+}
+
+.carrito-item {
+  background: #fff7ed;
+  border-radius: 12px;
+  padding: 0.6rem 0.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.carrito-info-principal {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+}
+
+.carrito-nombre {
+  font-weight: 600;
+}
+
+.carrito-precio-unit {
+  font-size: 0.85rem;
+  color: #7a6355;
+}
+
+.carrito-controles {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.3rem;
+}
+
+.carrito-cantidad {
+  font-size: 0.85rem;
+}
+
+.carrito-btn-cant {
+  border-radius: 999px;
+  border: none;
+  background: #f8b4c4;
+  width: 24px;
+  height: 24px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.carrito-btn-cant:hover {
+  background: #e35b7a;
+  color: #ffffff;
+}
+
+/* Resumen y acciones */
+.carrito-resumen {
+  border-top: 1px dashed #f0d2c0;
+  padding-top: 0.6rem;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.carrito-subtotal {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.4rem;
+}
+
+.carrito-acciones {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.4rem;
+  margin-top: 0.4rem;
+}
+
+.btn-vaciar,
+.btn-pagar {
+  flex: 1;
+  border-radius: 999px;
+  border: none;
+  padding: 0.45rem 0.7rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-vaciar {
+  background: #f0d2c0;
+  color: #4a2c2a;
+}
+
+.btn-vaciar:hover {
+  background: #e4bfa7;
+}
+
+.btn-pagar {
+  background: #e35b7a;
+  color: #ffffff;
+}
+
+.btn-pagar:hover {
+  background: #c74463;
+}
+
+/* Responsive: carrito abajo en pantallas pequeñas */
+@media (max-width: 900px) {
+  .carrito {
+    position: static;
+    width: 100%;
+    max-height: none;
+    margin: 1rem auto 0;
+  }
+}
